@@ -1,0 +1,8 @@
+# aquatech-somente-html
+
+
+.navbar .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
